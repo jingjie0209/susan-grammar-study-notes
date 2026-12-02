@@ -52,7 +52,7 @@
   .ladder-table tbody tr:nth-child(3n) td:first-child{background:#ffe4ce}
 }
 
-/* Local A-001 activity sample: original ladder rows remain intact. */
+/* Authored activity supplements: original ladder rows remain intact. */
 @media screen{
   .ladder-table:has(.game-column) th:nth-child(1){width:8%}
   .ladder-table:has(.game-column) th:nth-child(2){width:19%}
